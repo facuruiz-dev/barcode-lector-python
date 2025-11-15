@@ -1,0 +1,69 @@
+# Entornos virtuales
+venv/
+.venv/
+env/
+ENV/
+*.env
+
+# Archivos compilados de Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Archivos de paquetes
+*.egg
+*.egg-info/
+dist/
+build/
+eggs/
+parts/
+var/
+sdist/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+
+# Cache de herramienta de tests
+.pytest_cache/
+cover/
+htmlcov/
+.tox/
+.nox/
+
+# IDEs y editores
+.vscode/
+.idea/
+*.iml
+
+# Archivos de logs
+*.log
+
+# Archivos de configuración sensibles
+*.env
+*.ini
+*.cfg
+*.json
+
+# Archivos temporales del sistema
+.DS_Store
+Thumbs.db
+
+# Archivos generados por Jupyter
+.ipynb_checkpoints/
+
+# Archivos temporales
+*.tmp
+*.swp
+*.swo
+*~
+
+# Archivos de MyPy
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# Archivos de Pylint
+pylint.log
+
+# Otros
+logs/
